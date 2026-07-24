@@ -1,0 +1,11 @@
+services:
+  portafolio:
+    container_name: servico-portafolio
+    build: .
+    user: "1000:1000"
+    ports:
+      - "4200:4200"
+    volumes:
+      - .:/app
+    stdin_open: true
+    tty: true
